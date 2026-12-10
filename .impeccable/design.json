@@ -1,0 +1,365 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-10T16:47:57+00:00",
+  "title": "Design System: S Vishwa",
+  "extensions": {
+    "colorMeta": {
+      "tension-red": {
+        "role": "primary",
+        "displayName": "Tension Red",
+        "canonical": "#d62828",
+        "tonalRamp": [
+          "oklch(15% 0.084 27)",
+          "oklch(25% 0.113 27)",
+          "oklch(35% 0.142 27)",
+          "oklch(45% 0.171 27)",
+          "oklch(58% 0.191 27)",
+          "oklch(70% 0.156 27)",
+          "oklch(82% 0.121 27)",
+          "oklch(95% 0.084 27)"
+        ]
+      },
+      "red-ink": {
+        "role": "primary",
+        "displayName": "Red Ink",
+        "canonical": "#ae1f1f",
+        "tonalRamp": [
+          "oklch(15% 0.071 27)",
+          "oklch(25% 0.096 27)",
+          "oklch(35% 0.121 27)",
+          "oklch(45% 0.145 27)",
+          "oklch(58% 0.163 27)",
+          "oklch(70% 0.133 27)",
+          "oklch(82% 0.103 27)",
+          "oklch(95% 0.071 27)"
+        ]
+      },
+      "carbon-ink": {
+        "role": "neutral",
+        "displayName": "Carbon Ink",
+        "canonical": "#0d0d0f",
+        "tonalRamp": [
+          "oklch(15% 0.002 285)",
+          "oklch(25% 0.002 285)",
+          "oklch(35% 0.003 285)",
+          "oklch(45% 0.003 285)",
+          "oklch(58% 0.004 285)",
+          "oklch(70% 0.003 285)",
+          "oklch(82% 0.002 285)",
+          "oklch(95% 0.002 285)"
+        ]
+      },
+      "graphite": {
+        "role": "neutral",
+        "displayName": "Graphite",
+        "canonical": "#2a2a2c",
+        "tonalRamp": [
+          "oklch(15% 0.002 285)",
+          "oklch(25% 0.002 285)",
+          "oklch(35% 0.003 285)",
+          "oklch(45% 0.003 285)",
+          "oklch(58% 0.004 285)",
+          "oklch(70% 0.003 285)",
+          "oklch(82% 0.002 285)",
+          "oklch(95% 0.002 285)"
+        ]
+      },
+      "concrete-ground": {
+        "role": "neutral",
+        "displayName": "Concrete Ground",
+        "canonical": "#e7e5e1",
+        "tonalRamp": [
+          "oklch(15% 0.003 85)",
+          "oklch(25% 0.003 85)",
+          "oklch(35% 0.004 85)",
+          "oklch(45% 0.005 85)",
+          "oklch(58% 0.006 85)",
+          "oklch(70% 0.005 85)",
+          "oklch(82% 0.004 85)",
+          "oklch(95% 0.003 85)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#f2f1ed",
+        "tonalRamp": [
+          "oklch(15% 0.003 95)",
+          "oklch(25% 0.003 95)",
+          "oklch(35% 0.004 95)",
+          "oklch(45% 0.005 95)",
+          "oklch(58% 0.006 95)",
+          "oklch(70% 0.005 95)",
+          "oklch(82% 0.004 95)",
+          "oklch(95% 0.003 95)"
+        ]
+      },
+      "muted-slate": {
+        "role": "neutral",
+        "displayName": "Muted Slate",
+        "canonical": "#57554f",
+        "tonalRamp": [
+          "oklch(15% 0.005 85)",
+          "oklch(25% 0.007 85)",
+          "oklch(35% 0.009 85)",
+          "oklch(45% 0.010 85)",
+          "oklch(58% 0.011 85)",
+          "oklch(70% 0.009 85)",
+          "oklch(82% 0.007 85)",
+          "oklch(95% 0.005 85)"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#b8b4ab",
+        "tonalRamp": [
+          "oklch(15% 0.006 85)",
+          "oklch(25% 0.008 85)",
+          "oklch(35% 0.010 85)",
+          "oklch(45% 0.012 85)",
+          "oklch(58% 0.013 85)",
+          "oklch(70% 0.011 85)",
+          "oklch(82% 0.009 85)",
+          "oklch(95% 0.006 85)"
+        ]
+      },
+      "slack-ash": {
+        "role": "neutral",
+        "displayName": "Slack Ash",
+        "canonical": "#a3a19c",
+        "tonalRamp": [
+          "oklch(15% 0.003 85)",
+          "oklch(25% 0.005 85)",
+          "oklch(35% 0.006 85)",
+          "oklch(45% 0.007 85)",
+          "oklch(58% 0.008 85)",
+          "oklch(70% 0.006 85)",
+          "oklch(82% 0.005 85)",
+          "oklch(95% 0.003 85)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero name only; featured project title at clamp(3.2rem, 6vw, 5rem), 0.85 leading."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section titles, followed by a graphite rule ending in a node dot."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Role and education titles; 1.75rem for group and toolkit heads."
+      },
+      "title-sm": {
+        "displayName": "Title Small",
+        "purpose": "Project row titles."
+      },
+      "node": {
+        "displayName": "Node",
+        "purpose": "Node-label titles on the 3D stage and goal names."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Prose, max 64ch; hero lede 1.125rem at 40ch."
+      },
+      "body-sm": {
+        "displayName": "Body Small",
+        "purpose": "Row descriptions, group notes, captions."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Uppercase mono for buttons, nav, list heads, dt labels, designations."
+      },
+      "data": {
+        "displayName": "Data",
+        "purpose": "Readout values, dates, counts, hashes; tabular numerals."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The one easing for every UI transition: settles, never snaps."
+      },
+      {
+        "name": "breath",
+        "value": "7.5s ease-in-out infinite",
+        "purpose": "Shared breathing period for the 3D column and live dots."
+      },
+      {
+        "name": "state",
+        "value": "0.25s",
+        "purpose": "Button fill and colour changes."
+      },
+      {
+        "name": "underline-draw",
+        "value": "0.4s",
+        "purpose": "Nav underline drawing in from the left."
+      },
+      {
+        "name": "cord-draw",
+        "value": "0.6s to 0.7s",
+        "purpose": "Row cord and primary-button cord redraw."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animations off, transitions 0.01ms, 3D static pose",
+        "purpose": "prefers-reduced-motion behaviour."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "wide",
+        "value": "1180px"
+      },
+      {
+        "name": "mobile",
+        "value": "860px"
+      }
+    ],
+    "shapes": {
+      "chamfer": {
+        "sm": "8px",
+        "md": "10px",
+        "panel": "14px",
+        "feature": "22px",
+        "clipPath": "polygon(0 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% 100%, var(--cut) 100%, 0 calc(100% - var(--cut)))"
+      }
+    },
+    "material3d": {
+      "carbon-strut": "#141416",
+      "steel-ferrule": "#d2cfc8",
+      "cord-slack": "#8f8d88",
+      "cord-taut": "#b81a1a"
+    }
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Carbon chamfered block with a red cord glyph; the one main action per area.",
+      "html": "<div class=\"ds-root\"><a class=\"ds-btn ds-btn-primary\" href=\"#\">Email me<svg class=\"ds-cord\" viewBox=\"0 0 64 12\" aria-hidden=\"true\"><path d=\"M1 10H40L56 3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><circle cx=\"40\" cy=\"10\" r=\"1.8\" fill=\"currentColor\"/><circle cx=\"56\" cy=\"3\" r=\"1.8\" fill=\"currentColor\"/></svg></a></div>",
+      "css": ":host, .ds-root { --ground:#e7e5e1; --paper:#f2f1ed; --ink:#0d0d0f; --graphite:#2a2a2c; --muted:#57554f; --rule:#b8b4ab; --ash:#a3a19c; --red:#d62828; --red-ink:#ae1f1f; --f-display:'Saira Semi Condensed','Arial Narrow',sans-serif; --f-mono:'Martian Mono',ui-monospace,monospace; --f-body:'Archivo',system-ui,sans-serif; --ease-out:cubic-bezier(0.16,1,0.3,1); } .ds-btn { --cut:10px; position:relative; display:inline-flex; align-items:center; gap:14px; min-height:46px; padding:0 18px 0 20px; background:var(--ink,#0d0d0f); color:var(--ink,#0d0d0f); font-family:var(--f-mono); font-size:0.75rem; font-weight:500; letter-spacing:0.06em; text-transform:uppercase; text-decoration:none; border:0; cursor:pointer; isolation:isolate; clip-path: polygon(0 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% 100%, var(--cut) 100%, 0 calc(100% - var(--cut))); transition:background-color .25s var(--ease-out), color .25s var(--ease-out); } .ds-btn::before { content:''; position:absolute; inset:1px; z-index:-1; background:var(--ground,#e7e5e1); clip-path: polygon(0 0, calc(100% - var(--cut) + 0.4px) 0, 100% calc(var(--cut) - 0.4px), 100% 100%, calc(var(--cut) - 0.4px) 100%, 0 calc(100% - var(--cut) + 0.4px)); transition:background-color .25s var(--ease-out); } .ds-btn:hover::before { background:var(--paper,#f2f1ed); } .ds-btn:focus-visible { outline:2px solid var(--red,#d62828); outline-offset:-6px; } .ds-btn svg { width:14px; height:14px; transition:transform .35s var(--ease-out); } .ds-btn:hover svg { transform:translate(2px,-2px); } .ds-btn-primary { color:var(--paper,#f2f1ed); } .ds-btn-primary::before { display:none; } .ds-btn-primary:hover { background:#232327; } .ds-cord { width:54px !important; height:12px !important; color:var(--red,#d62828); } .ds-cord path { stroke-dasharray:64; } .ds-btn-primary:hover .ds-cord { transform:none; } .ds-btn-primary:hover .ds-cord path { animation:ds-draw .7s var(--ease-out); } @keyframes ds-draw { from { stroke-dashoffset:64; } }"
+    },
+    {
+      "name": "Frame Button",
+      "kind": "button",
+      "refersTo": "button-frame",
+      "description": "1px carbon chamfered frame on the ground; secondary links.",
+      "html": "<div class=\"ds-root\"><a class=\"ds-btn\" href=\"#\">GitHub<svg viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M4 12 12 4M6 4h6v6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"square\"/></svg></a></div>",
+      "css": ":host, .ds-root { --ground:#e7e5e1; --paper:#f2f1ed; --ink:#0d0d0f; --graphite:#2a2a2c; --muted:#57554f; --rule:#b8b4ab; --ash:#a3a19c; --red:#d62828; --red-ink:#ae1f1f; --f-display:'Saira Semi Condensed','Arial Narrow',sans-serif; --f-mono:'Martian Mono',ui-monospace,monospace; --f-body:'Archivo',system-ui,sans-serif; --ease-out:cubic-bezier(0.16,1,0.3,1); } .ds-btn { --cut:10px; position:relative; display:inline-flex; align-items:center; gap:14px; min-height:46px; padding:0 18px 0 20px; background:var(--ink,#0d0d0f); color:var(--ink,#0d0d0f); font-family:var(--f-mono); font-size:0.75rem; font-weight:500; letter-spacing:0.06em; text-transform:uppercase; text-decoration:none; border:0; cursor:pointer; isolation:isolate; clip-path: polygon(0 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% 100%, var(--cut) 100%, 0 calc(100% - var(--cut))); transition:background-color .25s var(--ease-out), color .25s var(--ease-out); } .ds-btn::before { content:''; position:absolute; inset:1px; z-index:-1; background:var(--ground,#e7e5e1); clip-path: polygon(0 0, calc(100% - var(--cut) + 0.4px) 0, 100% calc(var(--cut) - 0.4px), 100% 100%, calc(var(--cut) - 0.4px) 100%, 0 calc(100% - var(--cut) + 0.4px)); transition:background-color .25s var(--ease-out); } .ds-btn:hover::before { background:var(--paper,#f2f1ed); } .ds-btn:focus-visible { outline:2px solid var(--red,#d62828); outline-offset:-6px; } .ds-btn svg { width:14px; height:14px; transition:transform .35s var(--ease-out); } .ds-btn:hover svg { transform:translate(2px,-2px); } "
+    },
+    {
+      "name": "Ghost Toggle",
+      "kind": "button",
+      "refersTo": "button-ghost-pressed",
+      "description": "Small frame button that inverts to carbon when pressed (Hold, Copy).",
+      "html": "<div class=\"ds-root\" style=\"display:flex;gap:12px\"><button class=\"ds-btn ds-btn-small\" aria-pressed=\"false\">Hold</button><button class=\"ds-btn ds-btn-small\" aria-pressed=\"true\">Hold</button></div>",
+      "css": ":host, .ds-root { --ground:#e7e5e1; --paper:#f2f1ed; --ink:#0d0d0f; --graphite:#2a2a2c; --muted:#57554f; --rule:#b8b4ab; --ash:#a3a19c; --red:#d62828; --red-ink:#ae1f1f; --f-display:'Saira Semi Condensed','Arial Narrow',sans-serif; --f-mono:'Martian Mono',ui-monospace,monospace; --f-body:'Archivo',system-ui,sans-serif; --ease-out:cubic-bezier(0.16,1,0.3,1); } .ds-btn { --cut:10px; position:relative; display:inline-flex; align-items:center; gap:14px; min-height:46px; padding:0 18px 0 20px; background:var(--ink,#0d0d0f); color:var(--ink,#0d0d0f); font-family:var(--f-mono); font-size:0.75rem; font-weight:500; letter-spacing:0.06em; text-transform:uppercase; text-decoration:none; border:0; cursor:pointer; isolation:isolate; clip-path: polygon(0 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% 100%, var(--cut) 100%, 0 calc(100% - var(--cut))); transition:background-color .25s var(--ease-out), color .25s var(--ease-out); } .ds-btn::before { content:''; position:absolute; inset:1px; z-index:-1; background:var(--ground,#e7e5e1); clip-path: polygon(0 0, calc(100% - var(--cut) + 0.4px) 0, 100% calc(var(--cut) - 0.4px), 100% 100%, calc(var(--cut) - 0.4px) 100%, 0 calc(100% - var(--cut) + 0.4px)); transition:background-color .25s var(--ease-out); } .ds-btn:hover::before { background:var(--paper,#f2f1ed); } .ds-btn:focus-visible { outline:2px solid var(--red,#d62828); outline-offset:-6px; } .ds-btn svg { width:14px; height:14px; transition:transform .35s var(--ease-out); } .ds-btn:hover svg { transform:translate(2px,-2px); } .ds-btn-small { --cut:8px; min-height:38px; padding:0 14px 0 16px; gap:10px; font-size:0.6875rem; } .ds-btn[aria-pressed='true'] { color:var(--paper,#f2f1ed); } .ds-btn[aria-pressed='true']::before { background:var(--ink,#0d0d0f); }"
+    },
+    {
+      "name": "Top Bar Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Mono uppercase links with a red underline that draws in from the left; current section in Red Ink.",
+      "html": "<div class=\"ds-root\"><nav class=\"ds-nav\"><a href=\"#\">Work</a><a href=\"#\" aria-current=\"true\">Experience</a><a href=\"#\">About</a><a href=\"#\">Contact</a></nav></div>",
+      "css": ":host, .ds-root { --ground:#e7e5e1; --paper:#f2f1ed; --ink:#0d0d0f; --graphite:#2a2a2c; --muted:#57554f; --rule:#b8b4ab; --ash:#a3a19c; --red:#d62828; --red-ink:#ae1f1f; --f-display:'Saira Semi Condensed','Arial Narrow',sans-serif; --f-mono:'Martian Mono',ui-monospace,monospace; --f-body:'Archivo',system-ui,sans-serif; --ease-out:cubic-bezier(0.16,1,0.3,1); } .ds-nav { display:flex; gap:4px; padding:12px; background:var(--ground,#e7e5e1); border-bottom:1px solid var(--rule,#b8b4ab); } .ds-nav a { position:relative; padding:8px 12px; font-family:var(--f-mono); font-size:0.6875rem; letter-spacing:0.08em; text-transform:uppercase; text-decoration:none; color:var(--graphite,#2a2a2c); } .ds-nav a::after { content:''; position:absolute; left:12px; right:12px; bottom:2px; height:1px; background:var(--red,#d62828); transform:scaleX(0); transform-origin:left; transition:transform .4s var(--ease-out); } .ds-nav a:hover::after, .ds-nav a[aria-current='true']::after { transform:scaleX(1); } .ds-nav a[aria-current='true'] { color:var(--red-ink,#ae1f1f); } .ds-nav a:focus-visible { outline:2px solid var(--red,#d62828); outline-offset:3px; }"
+    },
+    {
+      "name": "Work Chip",
+      "kind": "chip",
+      "refersTo": "chip-work",
+      "description": "Hairline-bordered mono chip listing sub-projects within a role.",
+      "html": "<div class=\"ds-root\"><ul class=\"ds-chips\"><li>Arcadia</li><li>DForms</li><li>Festember '26</li></ul></div>",
+      "css": ":host, .ds-root { --ground:#e7e5e1; --paper:#f2f1ed; --ink:#0d0d0f; --graphite:#2a2a2c; --muted:#57554f; --rule:#b8b4ab; --ash:#a3a19c; --red:#d62828; --red-ink:#ae1f1f; --f-display:'Saira Semi Condensed','Arial Narrow',sans-serif; --f-mono:'Martian Mono',ui-monospace,monospace; --f-body:'Archivo',system-ui,sans-serif; --ease-out:cubic-bezier(0.16,1,0.3,1); } .ds-chips { list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:8px; } .ds-chips li { padding:5px 10px; border:1px solid var(--rule,#b8b4ab); border-radius:2px; font-family:var(--f-mono); font-size:0.6875rem; color:var(--graphite,#2a2a2c); }"
+    },
+    {
+      "name": "Readout Panel",
+      "kind": "card",
+      "refersTo": "panel-frame",
+      "description": "Chamfered paper frame with mono rows of live model values; the only panel form.",
+      "html": "<div class=\"ds-root\"><aside class=\"ds-panel\"><p class=\"ds-ro-head\"><span class=\"ds-live\"></span>Model · column</p><dl><div><dt>Height</dt><dd>1.184 m</dd></div><div><dt>Tension</dt><dd>+2.146 kN</dd></div><div><dt>Mode</dt><dd>Inhale</dd></div></dl></aside></div>",
+      "css": ":host, .ds-root { --ground:#e7e5e1; --paper:#f2f1ed; --ink:#0d0d0f; --graphite:#2a2a2c; --muted:#57554f; --rule:#b8b4ab; --ash:#a3a19c; --red:#d62828; --red-ink:#ae1f1f; --f-display:'Saira Semi Condensed','Arial Narrow',sans-serif; --f-mono:'Martian Mono',ui-monospace,monospace; --f-body:'Archivo',system-ui,sans-serif; --ease-out:cubic-bezier(0.16,1,0.3,1); } .ds-panel { --cut:14px; position:relative; isolation:isolate; display:grid; gap:12px; width:232px; padding:16px; background:var(--graphite,#2a2a2c); clip-path: polygon(0 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% 100%, var(--cut) 100%, 0 calc(100% - var(--cut))); } .ds-panel::before { content:''; position:absolute; inset:1px; z-index:-1; background:var(--paper,#f2f1ed); clip-path: polygon(0 0, calc(100% - var(--cut) + 0.4px) 0, 100% calc(var(--cut) - 0.4px), 100% 100%, calc(var(--cut) - 0.4px) 100%, 0 calc(100% - var(--cut) + 0.4px)); } .ds-ro-head { margin:0; display:flex; align-items:center; gap:10px; font-family:var(--f-mono); font-size:0.625rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--ink,#0d0d0f); } .ds-live { width:7px; height:7px; border-radius:50%; background:var(--red,#d62828); animation:ds-breathe 7.5s ease-in-out infinite; } @keyframes ds-breathe { 50% { transform:scale(.55); opacity:.55; } } .ds-panel dl { margin:0; } .ds-panel dl > div { display:flex; justify-content:space-between; align-items:baseline; padding:7px 0; border-top:1px solid var(--rule,#b8b4ab); } .ds-panel dt { font-family:var(--f-mono); font-size:0.625rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--muted,#57554f); } .ds-panel dd { margin:0; font-family:var(--f-mono); font-size:0.8125rem; font-variant-numeric:tabular-nums; color:var(--red-ink,#ae1f1f); }"
+    },
+    {
+      "name": "Section Heading",
+      "kind": "custom",
+      "refersTo": "headline",
+      "description": "Uppercase Saira headline, graphite rule ending in a ringed node dot, optional muted aside.",
+      "html": "<div class=\"ds-root\"><header class=\"ds-sec\"><h2>Selected work</h2><span class=\"ds-rule\"><i></i></span><p>Code for everything is public on GitHub</p></header></div>",
+      "css": ":host, .ds-root { --ground:#e7e5e1; --paper:#f2f1ed; --ink:#0d0d0f; --graphite:#2a2a2c; --muted:#57554f; --rule:#b8b4ab; --ash:#a3a19c; --red:#d62828; --red-ink:#ae1f1f; --f-display:'Saira Semi Condensed','Arial Narrow',sans-serif; --f-mono:'Martian Mono',ui-monospace,monospace; --f-body:'Archivo',system-ui,sans-serif; --ease-out:cubic-bezier(0.16,1,0.3,1); } .ds-sec { display:flex; align-items:baseline; gap:24px; } .ds-sec h2 { margin:0; flex:none; font-family:var(--f-display); font-weight:500; font-size:2.4rem; line-height:1; letter-spacing:0.018em; text-transform:uppercase; color:var(--ink,#0d0d0f); } .ds-rule { position:relative; flex:1; height:1px; background:var(--graphite,#2a2a2c); align-self:center; margin-top:.4em; } .ds-rule i { position:absolute; right:0; top:-4px; width:9px; height:9px; border-radius:50%; background:var(--paper,#f2f1ed); border:1.4px solid var(--ink,#0d0d0f); box-sizing:border-box; } .ds-sec p { margin:0; flex:none; font-family:var(--f-body); font-size:0.875rem; color:var(--muted,#57554f); }"
+    },
+    {
+      "name": "Ruled Project Row",
+      "kind": "custom",
+      "refersTo": "title-sm",
+      "description": "Hairline-separated row; a red cord draws along its bottom edge on hover or focus.",
+      "html": "<div class=\"ds-root\"><ul class=\"ds-rows\"><li class=\"ds-row\"><div><h4>Hybrid Search Engine</h4><p>FAISS dense + BM25 sparse retrieval, RRF fusion, cross-encoder reranking.</p></div><a href=\"#\">Code</a><span class=\"ds-cordline\"></span></li></ul></div>",
+      "css": ":host, .ds-root { --ground:#e7e5e1; --paper:#f2f1ed; --ink:#0d0d0f; --graphite:#2a2a2c; --muted:#57554f; --rule:#b8b4ab; --ash:#a3a19c; --red:#d62828; --red-ink:#ae1f1f; --f-display:'Saira Semi Condensed','Arial Narrow',sans-serif; --f-mono:'Martian Mono',ui-monospace,monospace; --f-body:'Archivo',system-ui,sans-serif; --ease-out:cubic-bezier(0.16,1,0.3,1); } .ds-rows { list-style:none; margin:0; padding:0; border-bottom:1px solid var(--rule,#b8b4ab); } .ds-row { position:relative; display:grid; grid-template-columns:minmax(0,1fr) auto; gap:24px; padding:22px 0; border-top:1px solid var(--rule,#b8b4ab); } .ds-row h4 { margin:0; font-family:var(--f-display); font-weight:500; font-size:1.375rem; line-height:1; letter-spacing:0.01em; text-transform:uppercase; color:var(--ink,#0d0d0f); } .ds-row p { margin:6px 0 0; font-family:var(--f-body); font-size:0.9375rem; line-height:1.55; color:var(--muted,#57554f); } .ds-row a { font-family:var(--f-mono); font-size:0.6875rem; letter-spacing:0.06em; text-transform:uppercase; text-decoration:none; color:var(--ink,#0d0d0f); } .ds-row a:hover { color:var(--red-ink,#ae1f1f); } .ds-row a:focus-visible { outline:2px solid var(--red,#d62828); outline-offset:3px; } .ds-cordline { position:absolute; left:0; right:0; bottom:-1px; height:1px; background:var(--red,#d62828); transform:scaleX(0); transform-origin:left; transition:transform .6s var(--ease-out); } .ds-row:hover .ds-cordline, .ds-row:focus-within .ds-cordline { transform:scaleX(1); } .ds-row:hover h4 { color:var(--red-ink,#ae1f1f); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Breathing Column",
+    "overview": "The system is a tensegrity sculpture laid out as a page. A pale concrete ground with fine grain carries matte carbon-black members, hairline leader lines, and small ringed node dots; one tension red is the only colour that acts. Facts sit at nodes, connected by thin lines to the structure that holds them, and the structure is live: it breathes on a slow cycle, it can be pulled, and it settles back with damped motion. Nothing snaps.\n\nDensity is that of an engineering drawing: generous ground, then tight, ruled lists of data set in a monospace. Type is a technical semi-condensed display face set in caps for names and headings, a readable grotesk for prose, and a monospace reserved for designations, values, dates and controls. Panels are framed, not floated: a one-pixel graphite edge with a chamfered corner, never a shadowed card. The page refuses both the dark-hero-with-floating-blob developer portfolio and the white resume page.",
+    "keyCharacteristics": [
+      "Pale grained concrete ground; carbon ink; one acting red.",
+      "Hairline rules and leader lines ending in ringed node dots.",
+      "Chamfered (cut-corner) frames for buttons and panels; no radius, no shadow.",
+      "Uppercase semi-condensed display; monospace only for data and labels.",
+      "One shared breath (7.5s) across the 3D column and every live indicator."
+    ],
+    "rules": [
+      {
+        "name": "The One Acting Colour Rule",
+        "body": "Red appears only where something is under load, live, current, or actionable. Decoration in red is forbidden; a red element must mean something.",
+        "section": "colors"
+      },
+      {
+        "name": "The Red Ink Rule",
+        "body": "Text that is red uses Red Ink (#ae1f1f); Tension Red (#d62828) is for strokes, dots, fills and focus.",
+        "section": "colors"
+      },
+      {
+        "name": "The Taut/Slack Rule",
+        "body": "Built, active, or loaded things are drawn in carbon or red; planned, inactive, or slack things are drawn in Slack Ash, dashed where they are lines.",
+        "section": "colors"
+      },
+      {
+        "name": "The Caps-Only-For-Display Rule",
+        "body": "Every Saira heading is uppercase with positive tracking (0.01em to 0.04em); Archivo prose is never uppercase.",
+        "section": "typography"
+      },
+      {
+        "name": "The Mono-Means-Data Rule",
+        "body": "Martian Mono is used only for designations, values, dates, hashes, stack names, and control labels. A sentence of prose is never set in mono.",
+        "section": "typography"
+      },
+      {
+        "name": "The Frame-Not-Float Rule",
+        "body": "A panel is a thin-ruled frame on the ground. If it needs to stand out, it gets a paper fill and a chamfer, not a shadow.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep red for load, state and action only: cords, live and status dots, focus, active nav, underline draws.",
+      "**Do** set red text in Red Ink (#ae1f1f), never Tension Red (#d62828).",
+      "**Do** separate content with 1px Hairline (#b8b4ab) rules and connect labels to things with leader lines ending in ringed node dots.",
+      "**Do** chamfer buttons and panels with the two-corner 45-degree cut; keep everything else square.",
+      "**Do** draw planned or inactive members in Slack Ash, dashed, and built ones in carbon.",
+      "**Do** let motion breathe and settle with the shared ease (cubic-bezier(0.16, 1, 0.3, 1)) and the 7.5s breath; under reduced motion, hold a static pose."
+    ],
+    "donts": [
+      "**Don't** use box-shadows, glows, blur, or floating cards; depth belongs to the 3D column alone.",
+      "**Don't** introduce a second accent colour or gradient fills in the interface.",
+      "**Don't** set prose in Martian Mono, or set Archivo prose in uppercase.",
+      "**Don't** put a mono label above a heading unless it states a real status; decorative kickers and eyebrows are not part of this system.",
+      "**Don't** use rounded corners beyond the 2px work chip and circular node dots.",
+      "**Don't** use Slack Ash for text."
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+node_modules
+dist
+.impeccable/questions/
+.impeccable/mocks/
+.impeccable/review/
+.impeccable/config.local.json
+.impeccable/reference/
+assets-src/
+.impeccable/hook.cache.json
