@@ -123,14 +123,64 @@ async function start() {
   await lit;
 }
 
-// the page is never held hostage by the loader
-const bail = setTimeout(() => root.classList.add('loaded', 'lit'), 15000);
-start()
-  .catch((err) => {
-    console.warn('Room unavailable, showing the plain page.', err);
-    root.classList.add('no-room', 'loaded', 'lit', 'reading');
-  })
-  .finally(() => clearTimeout(bail));
+let booting = false;
+function boot() {
+  if (booting) return;
+  booting = true;
+  // the page is never held hostage by the loader
+  const bail = setTimeout(() => root.classList.add('loaded', 'lit'), 15000);
+  start()
+    .catch((err) => {
+      console.warn('Room unavailable, showing the plain page.', err);
+      root.classList.add('no-room', 'loaded', 'lit', 'reading');
+    })
+    .finally(() => clearTimeout(bail));
+}
+
+// ------------------------------------------------------------ quick view
+// The same content as a plain, fast page with no 3D. Remembered between visits; opening
+// the site with it on (or with ?quick) never downloads the room at all.
+
+const quickBtn = $<HTMLButtonElement>('[data-quick]')!;
+const QUICK_KEY = 'quick-view';
+const stored = (() => {
+  try {
+    return localStorage.getItem(QUICK_KEY) === '1';
+  } catch {
+    return false;
+  }
+})();
+let quick = new URLSearchParams(location.search).has('quick') || stored;
+
+function setQuick(on: boolean) {
+  const anchor = sections[Math.round(chapterAt())];
+  quick = on;
+  try {
+    localStorage.setItem(QUICK_KEY, on ? '1' : '0');
+  } catch {
+    /* private mode: just not remembered */
+  }
+  root.classList.toggle('quick', on);
+  quickBtn.setAttribute('aria-pressed', String(on));
+  if (on) {
+    room?.setRunning(false);
+    room?.clearPointer();
+    tag.classList.remove('on');
+  } else if (room) {
+    room.setRunning(true);
+    room.resize();
+  } else boot();
+  // stay on the same section across the change of layout
+  if (lenis) lenis.scrollTo(anchor, { immediate: true, force: true });
+  else anchor.scrollIntoView();
+  onScroll();
+}
+quickBtn.addEventListener('click', () => setQuick(!quick));
+
+if (quick) {
+  root.classList.add('quick', 'loaded', 'lit');
+  quickBtn.setAttribute('aria-pressed', 'true');
+} else boot();
 
 // pointer: hover names the object, click opens it
 let tx = 0;
@@ -141,7 +191,7 @@ const overUi = (t: EventTarget | null) => t instanceof Element && !!t.closest('.
 addEventListener('pointermove', (e) => {
   tx = e.clientX;
   ty = e.clientY;
-  if (!room || mobile) return;
+  if (!room || mobile || quick) return;
   if (overUi(e.target)) {
     room.clearPointer();
     tag.classList.remove('on');
@@ -187,7 +237,7 @@ document.querySelectorAll<HTMLElement>('[data-project]').forEach((row) => {
   row.addEventListener('pointerleave', () => room?.focusProject(null));
 });
 
-document.addEventListener('visibilitychange', () => room?.setRunning(!document.hidden));
+document.addEventListener('visibilitychange', () => room?.setRunning(!document.hidden && !quick));
 addEventListener('resize', () => room?.resize());
 
 // ------------------------------------------------------------ copy email

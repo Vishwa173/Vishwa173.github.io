@@ -50,7 +50,7 @@ function atlasChapter() {
       <p class="sub">A replicated key-value store in Go, built from the disk up</p>
       <p class="status"><span class="live" aria-hidden="true"></span>In progress · storage engine complete</p>
       <p class="body">${esc(atlas.summary)}</p>
-      <p class="note">On the screen: <code>wal.go</code> and the real <code>git log</code> from the repository.</p>
+      <p class="note in-room">On the screen: <code>wal.go</code> and the real <code>git log</code> from the repository.</p>
       <h3 class="minor">Design goals</h3>
       <dl class="goals">${goals}</dl>
       <div class="log">
@@ -58,6 +58,7 @@ function atlasChapter() {
         <ol>${steps}</ol>
       </div>
       ${ext(atlas.repo, 'Read the code', 'btn btn-solid')}
+      ${scene('atlas')}
     </div>
   </section>`;
 }
@@ -90,8 +91,9 @@ function workChapter() {
   <section class="ch" id="work" data-ch="2" aria-labelledby="work-h">
     <div class="panel">
       <h2 id="work-h">Projects</h2>
-      <p class="sub">Every box on the shelf is a public repository. Point at one to pull it out.</p>
+      <p class="sub"><span class="in-room">Every box on the shelf is a public repository. Point at one to pull it out.</span><span class="in-page">Every project here is a public repository.</span></p>
       ${groups}
+      ${scene('work')}
     </div>
   </section>`;
 }
@@ -102,7 +104,7 @@ function gamesChapter() {
   <section class="ch" id="games" data-ch="3" aria-labelledby="games-h">
     <div class="panel">
       <h2 id="games-h">Games</h2>
-      <p class="sub">Three games that run in the browser. The cabinet is showing them.</p>
+      <p class="sub">Three games that run in the browser.<span class="in-room"> The cabinet is showing them.</span></p>
       <ul class="rows">${games.items
         .map(
           (p) => `
@@ -120,6 +122,7 @@ function gamesChapter() {
         )
         .join('')}
       </ul>
+      ${scene('games')}
     </div>
   </section>`;
 }
@@ -129,7 +132,7 @@ function experienceChapter() {
   <section class="ch" id="experience" data-ch="4" aria-labelledby="exp-h">
     <div class="panel">
       <h2 id="exp-h">Experience</h2>
-      <p class="sub">On the board, oldest to newest, strung on one thread.</p>
+      <p class="sub"><span class="in-room">On the board, oldest to newest, strung on one thread.</span><span class="in-page">Newest first.</span></p>
       <ol class="roles">${experience
         .map(
           (r) => `
@@ -143,6 +146,7 @@ function experienceChapter() {
         )
         .join('')}
       </ol>
+      ${scene('experience')}
     </div>
   </section>`;
 }
@@ -163,6 +167,7 @@ function aboutChapter() {
         .map(([k, v]) => `<div><dt>${esc(k)}</dt><dd><ul class="stack">${v.map((s) => `<li>${esc(s)}</li>`).join('')}</ul></dd></div>`)
         .join('')}
       </dl>
+      ${scene('about')}
     </div>
   </section>`;
 }
@@ -179,6 +184,7 @@ function contactChapter() {
         ${ext(person.linkedin, 'LinkedIn', 'btn')}
         ${ext(person.github, 'GitHub', 'btn')}
       </div>
+      ${scene('contact')}
     </div>
     <footer class="foot">
       <p>© 2026 S Vishwa</p>
@@ -186,6 +192,27 @@ function contactChapter() {
     </footer>
   </section>`;
 }
+
+const SCENES: Record<string, string> = {
+  top:
+    'A dark workroom at night. A hanging lamp lights a desk with a monitor, a desk lamp and a keyboard; framed posters hang above it. A cork board covers the left wall, a window looks out over a city, and on the right stand a steel shelf of labelled archive boxes and an arcade cabinet trimmed in red.',
+  atlas:
+    'Close on the monitor. The editor shows wal.go from Atlas, the function that appends a record to the write-ahead log, and the terminal beside it prints the repository’s real git log.',
+  work:
+    'The steel shelf. Each cardboard archive box is labelled with a project and its stack; pointing at one slides it out. Books on the top shelf are labelled with programming languages.',
+  games:
+    'The arcade cabinet, its screen cycling through Cyberscape, Titan’s Circuit and Tic-Tac-Toe Bot. Beside it, two framed prints redraw Cyberscape and Titan’s Circuit in coloured characters that scatter around the cursor.',
+  experience:
+    'The cork board. Index cards for NIT Trichy, Festember, Archimedis Digital, Delta Force and Microsoft are pinned oldest to newest and joined by a red thread. Beside them: a handwritten checklist of Atlas milestones, a printed git log and three sticky notes.',
+  about:
+    'The window, about thirty floors up: a city at night with lit office windows, towers with blinking red warning lights, a moon and slow clouds.',
+  contact:
+    'Back at the desk under the lamp, the monitor still glowing beside a mug and a small tensegrity sculpture.',
+};
+
+/** A short written description of what the camera shows in this chapter. */
+const scene = (id: string) =>
+  `<details class="scene"><summary>Describe this scene</summary><p>${esc(SCENES[id])}</p></details>`;
 
 export function renderPage() {
   return `
@@ -195,13 +222,14 @@ export function renderPage() {
   <div class="loader-bar" aria-hidden="true"><span data-bar></span></div>
   <p class="loader-note"><span data-count>0</span>% · turning on the lights</p>
 </div>
-<canvas class="room" data-room aria-hidden="true"></canvas>
+<canvas class="room" data-room role="img" aria-label="${esc(SCENES.top)}"></canvas>
 <div class="shade" aria-hidden="true"></div>
 <header class="pill">
   <a class="pill-mark" href="#top" aria-label="S Vishwa, back to top">${mark}</a>
   <nav aria-label="Sections">
     <a href="#atlas">Atlas</a><a href="#work">Projects</a><a href="#games">Games</a><a href="#experience">Experience</a><a href="#about">About</a>
   </nav>
+  <button class="pill-quick" type="button" data-quick aria-pressed="false">Quick view</button>
   <button class="pill-sound" type="button" data-sound aria-pressed="false" aria-label="Play music"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span></button>
   <a class="pill-cta" href="#contact">Contact</a>
 </header>

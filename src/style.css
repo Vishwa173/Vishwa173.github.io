@@ -951,3 +951,123 @@ h2 {
     transition-delay: 0s !important;
   }
 }
+
+/* ------------------------------------------------------------ quick view switch */
+
+.pill-quick {
+  padding: 9px 14px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink-2);
+  font: inherit;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: color 0.25s, background-color 0.25s;
+}
+.pill-quick:hover {
+  color: var(--ink);
+  background: rgba(237, 230, 218, 0.08);
+}
+.pill-quick[aria-pressed='true'] {
+  color: var(--ink);
+  background: rgba(237, 230, 218, 0.12);
+}
+.pill-quick:focus-visible {
+  outline: 2px solid var(--signal);
+  outline-offset: 2px;
+}
+.no-room .pill-quick {
+  display: none;
+}
+
+/* ------------------------------------------------------------ describe this scene */
+
+.scene {
+  margin-top: 32px;
+  font-size: 0.8125rem;
+  color: var(--ink-3);
+}
+.scene summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  list-style: none;
+  transition: color 0.25s;
+}
+.scene summary::-webkit-details-marker {
+  display: none;
+}
+.scene summary::before {
+  content: '+';
+  width: 1ch;
+  font-family: var(--f-mono);
+}
+.scene[open] summary::before {
+  content: '−';
+}
+.scene summary:hover {
+  color: var(--ink-2);
+}
+.scene summary:focus-visible {
+  outline: 2px solid var(--signal);
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+.scene p {
+  max-width: 34rem;
+  margin-top: 10px;
+  line-height: 1.6;
+  color: var(--ink-2);
+}
+.no-room .scene {
+  display: none;
+}
+
+/* ------------------------------------------------------------ quick view: the plain page */
+
+.quick .room,
+.quick .shade,
+.quick .tag,
+.quick .scene,
+.quick .cue {
+  display: none;
+}
+.quick body {
+  background: var(--night);
+}
+.quick .ch {
+  min-height: 0;
+  padding: 112px var(--pad) 64px;
+  border-top: 1px solid rgba(237, 230, 218, 0.08);
+}
+.quick .ch-hero {
+  min-height: 0;
+  padding-top: 168px;
+  border-top: 0;
+}
+.quick .ch-hero::before {
+  display: none;
+}
+.quick .ch-contact {
+  min-height: 0;
+}
+.quick .panel {
+  width: min(46rem, 100%);
+}
+.quick .ch:not(.ch-hero):not(.seen) .panel > * {
+  opacity: 1;
+  transform: none;
+}
+
+/* copy that points at the room has a plain-page version */
+.in-page,
+.quick .in-room,
+.no-room .in-room {
+  display: none;
+}
+.quick .in-page,
+.no-room .in-page {
+  display: inline;
+}

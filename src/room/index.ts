@@ -12,6 +12,7 @@ import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
 import { atlas, atlasLog, experience, projectGroups, toolkit } from '../data.ts';
 import { asciiBlueprint } from './ascii.ts';
 import { makeCityscape } from './city.ts';
+import { mergeStatic } from './merge.ts';
 import { makeLivePoster, type LivePoster } from './livePoster.ts';
 import type { Stereo } from './music.ts';
 import {
@@ -147,7 +148,21 @@ export async function createRoom(opts: RoomOptions) {
   manager.onProgress = (_u, loaded, total) => opts.onProgress(loaded / total);
   const gltf = new GLTFLoader(manager);
   const texLoader = new THREE.TextureLoader(manager);
-  const loadModel = (id: string) => gltf.loadAsync(`/models/${id}/${id}.gltf`).then((g) => shadowed(g.scene));
+  // Transmission makes three.js render the whole scene a second time every frame; at the
+  // size these glass parts appear, plain translucency looks the same.
+  const noTransmission = (root: THREE.Object3D) => {
+    root.traverse((o) => {
+      const m = (o as THREE.Mesh).material as THREE.MeshPhysicalMaterial | undefined;
+      if (m && m.transmission > 0) {
+        m.transmission = 0;
+        m.transparent = true;
+        m.opacity = 0.45;
+        m.depthWrite = false;
+      }
+    });
+    return root;
+  };
+  const loadModel = (id: string) => gltf.loadAsync(`/models/${id}/${id}.gltf`).then((g) => noTransmission(shadowed(g.scene)));
   const tex = (path: string, srgb: boolean, repeat: [number, number]) => {
     const t = texLoader.load(path);
     t.wrapS = t.wrapT = THREE.RepeatWrapping;
@@ -998,7 +1013,8 @@ export async function createRoom(opts: RoomOptions) {
       reveal = reduced ? revealTarget : Math.min(revealTarget, reveal + dt * 0.55);
       paint();
       lastPaint = time;
-    } else if (time - lastPaint > 0.55 && lv.monitor > 0) {
+    } else if (time - lastPaint > 0.55 && lv.monitor > 0 && Math.abs(cam.cur - 1) < 0.5) {
+      // the caret only blinks where it can be read: a full repaint is a 2048px upload
       caret = !caret;
       paint();
       lastPaint = time;
@@ -1059,6 +1075,8 @@ export async function createRoom(opts: RoomOptions) {
     }
   };
 
+  // fewer, larger draw calls: merge everything that never moves
+  mergeStatic(scene, pickables);
   paint();
   applyLights(0);
   renderer.shadowMap.needsUpdate = true;
